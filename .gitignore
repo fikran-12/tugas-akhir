@@ -1,0 +1,16 @@
+# 1. Folder Dependency (Wajib diabaikan)
+node_modules/
+
+# 2. File Kunci Pribadi (Wajib diabaikan)
+# Kunci ini TIDAK BOLEH diunggah ke repository publik manapun.
+keys/private.pem
+private.pem
+
+# 3. File Kunci Publik (Wajib diabaikan untuk keamanan)
+# Walaupun publik, menyimpannya di keys/private_key.pem, private_key.pem adalah risiko!
+keys/public.pem
+public.pem
+
+# 4. File Hasil Enkripsi (Opsional, tapi sebaiknya diabaikan)
+# Ini adalah hasil dari skrip keygen/enkripsi dan tidak perlu di-version control.
+encrypted_message.txt
